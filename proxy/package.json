@@ -1,0 +1,10 @@
+{
+  "name": "pci-tokenization-proxy",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^4.18.2",
+    "http-proxy-middleware": "^2.0.6",
+    "cors": "^2.8.5",
+    "uuid": "^9.0.0"
+  }
+}
